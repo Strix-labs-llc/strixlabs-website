@@ -13,12 +13,15 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#top" aria-label="Strix Labs home">
-        <span class="brand-mark" aria-hidden="true">S<span>/</span>L</span>
+        <img class="brand-logo" src="assets/strix-labs-logo.svg" alt="Strix Labs logo"
+             onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+        <span class="brand-mark brand-fallback" aria-hidden="true" hidden>S<span>/</span>L</span>
         <span class="brand-name">STRIX <b>LABS</b></span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#capabilities">Capabilities</a>
         <a href="#platforms">Platforms</a>
+        <a href="#about">About</a>
         <a href="#company">Company</a>
       </nav>
     </div>
@@ -100,10 +103,41 @@
       </div>
     </section>
 
+    <section class="about section-pad" id="about">
+      <div class="container">
+        <div class="about-heading">
+          <p class="section-index">04 / ABOUT</p>
+          <div>
+            <h2>People behind<br><span>the engineering.</span></h2>
+            <p class="lead">Strix Labs brings together practical technical experience and a commitment to building secure, dependable technology. Meet the people guiding our work.</p>
+          </div>
+        </div>
+        <div class="owner-grid">
+          <article class="owner-card">
+            <div class="owner-photo" aria-hidden="true"><span>OWNER<br>PHOTO</span></div>
+            <div class="owner-details">
+              <p class="owner-role">FOUNDER / OWNER</p>
+              <h3>[Owner Name]</h3>
+              <p class="owner-bio">[Add a short professional biography describing this owner's experience, areas of expertise, and role at Strix Labs.]</p>
+            </div>
+          </article>
+          <article class="owner-card">
+            <div class="owner-photo" aria-hidden="true"><span>OWNER<br>PHOTO</span></div>
+            <div class="owner-details">
+              <p class="owner-role">CO-FOUNDER / OWNER</p>
+              <h3>[Owner Name]</h3>
+              <p class="owner-bio">[Add a short professional biography describing this owner's experience, areas of expertise, and role at Strix Labs.]</p>
+            </div>
+          </article>
+        </div>
+        <p class="about-edit-note">Owner names, titles, biographies, and photos are placeholders ready to customize.</p>
+      </div>
+    </section>
+
     <section class="company section-pad" id="company">
       <div class="container company-grid">
         <div>
-          <p class="section-index">04 / COMPANY</p>
+          <p class="section-index">05 / COMPANY</p>
           <h2>Strix Labs<span class="accent">.</span></h2>
           <p class="lead">A technical services company focused on cybersecurity, cloud infrastructure, and education for commercial and government-facing environments.</p>
         </div>
@@ -121,7 +155,9 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="brand footer-brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">S<span>/</span>L</span>
+        <img class="brand-logo" src="assets/strix-labs-logo.svg" alt="Strix Labs logo"
+             onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+        <span class="brand-mark brand-fallback" aria-hidden="true" hidden>S<span>/</span>L</span>
         <span class="brand-name">STRIX <b>LABS</b></span>
       </a>
       <p>Cybersecurity · Cloud Engineering · Education</p>
